@@ -11,8 +11,8 @@ const FAQS = [
     a: 'Unused items can be returned within 30 days of delivery for a full refund.',
   },
   {
-    q: 'Is my cart saved if I refresh?',
-    a: 'Yes. Both your Cart and Wishlist persist automatically via browser localStorage.',
+    q: 'How can I contact customer support?',
+    a: 'You can reach our customer support team via email at support@aura.com or by phone at +91-98*******6.',
   },
 ];
 
