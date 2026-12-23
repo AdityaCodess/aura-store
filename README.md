@@ -1,4 +1,4 @@
-# AURA
+# AURA - https://aurastorein.netlify.app/
 
 A clean, minimal e-commerce SPA built with React, Redux, and Tailwind CSS. Product data is pulled live from the Fake Store API, prices are converted to INR, and cart/wishlist state persists in `localStorage`.
 
